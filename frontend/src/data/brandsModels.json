@@ -1,0 +1,491 @@
+[
+  {
+    "brand": "audi",
+    "models": [
+      "a1",
+      "a3",
+      "a4",
+      "a5",
+      "a6",
+      "audi a1",
+      "etrone",
+      "q2",
+      "q7"
+    ]
+  },
+  {
+    "brand": "austin",
+    "models": [
+      "mini"
+    ]
+  },
+  {
+    "brand": "baic",
+    "models": [
+      "x25"
+    ]
+  },
+  {
+    "brand": "bajaj",
+    "models": [
+      "qute"
+    ]
+  },
+  {
+    "brand": "bmw",
+    "models": [
+      "218i",
+      "318i",
+      "320d",
+      "320i",
+      "420d",
+      "520d",
+      "520i",
+      "523i",
+      "740e",
+      "e90",
+      "x1",
+      "x5"
+    ]
+  },
+  {
+    "brand": "byd",
+    "models": [
+      "sealion"
+    ]
+  },
+  {
+    "brand": "chery",
+    "models": [
+      "qq"
+    ]
+  },
+  {
+    "brand": "chevrolet",
+    "models": [
+      "aveo",
+      "beat"
+    ]
+  },
+  {
+    "brand": "daihatsu",
+    "models": [
+      "charade",
+      "hijet",
+      "mira",
+      "taft",
+      "tanto",
+      "terios"
+    ]
+  },
+  {
+    "brand": "dfsk",
+    "models": [
+      "glory",
+      "other"
+    ]
+  },
+  {
+    "brand": "fiat",
+    "models": [
+      "500",
+      "uno"
+    ]
+  },
+  {
+    "brand": "ford",
+    "models": [
+      "anglia",
+      "cortina",
+      "festiva",
+      "focus",
+      "kuga",
+      "laser"
+    ]
+  },
+  {
+    "brand": "hillman",
+    "models": [
+      "mins",
+      "minx"
+    ]
+  },
+  {
+    "brand": "honda",
+    "models": [
+      "city",
+      "civic",
+      "crv",
+      "fit",
+      "fit aria",
+      "gp1",
+      "gp5",
+      "grace",
+      "honda civic ex",
+      "insight",
+      "n",
+      "n-box",
+      "other",
+      "s660",
+      "vezel",
+      "vezel z",
+      "zrv"
+    ]
+  },
+  {
+    "brand": "hyundai",
+    "models": [
+      "accent",
+      "eon",
+      "getz",
+      "grand",
+      "matrix",
+      "santro",
+      "sonata",
+      "trajet",
+      "tucson"
+    ]
+  },
+  {
+    "brand": "jaguar",
+    "models": [
+      "f-type"
+    ]
+  },
+  {
+    "brand": "jeep",
+    "models": [
+      "gladiator",
+      "wrangler"
+    ]
+  },
+  {
+    "brand": "kia",
+    "models": [
+      "carens",
+      "carnival",
+      "cerato",
+      "picanto",
+      "rio"
+    ]
+  },
+  {
+    "brand": "land rover",
+    "models": [
+      "defender",
+      "discovery",
+      "freelander",
+      "range rover"
+    ]
+  },
+  {
+    "brand": "lexus",
+    "models": [
+      "gx550",
+      "lbx",
+      "ls500h"
+    ]
+  },
+  {
+    "brand": "mazda",
+    "models": [
+      "2",
+      "3",
+      "6",
+      "demio",
+      "familia",
+      "flair",
+      "highest",
+      "hustler",
+      "maruti"
+    ]
+  },
+  {
+    "brand": "mercedes benz",
+    "models": [
+      "a180",
+      "benz c350",
+      "c200",
+      "c220",
+      "cla",
+      "e200",
+      "glb",
+      "s500"
+    ]
+  },
+  {
+    "brand": "mercedes-benz",
+    "models": [
+      "-",
+      "a180",
+      "amg",
+      "c180",
+      "c200",
+      "c350e",
+      "c350epremium",
+      "cla",
+      "cla220",
+      "e-350e",
+      "e180",
+      "e200",
+      "e220",
+      "e300",
+      "long",
+      "s300",
+      "w203"
+    ]
+  },
+  {
+    "brand": "mg",
+    "models": [
+      "mg4",
+      "zs"
+    ]
+  },
+  {
+    "brand": "micro",
+    "models": [
+      "baic",
+      "panda",
+      "trend"
+    ]
+  },
+  {
+    "brand": "mini",
+    "models": [
+      "cooper"
+    ]
+  },
+  {
+    "brand": "mitsubishi",
+    "models": [
+      "4dr",
+      "a172a",
+      "attrage",
+      "ck2",
+      "colt",
+      "eclipse",
+      "ek",
+      "es",
+      "galant",
+      "i",
+      "i-miev",
+      "l200",
+      "lancer",
+      "mirage",
+      "montero",
+      "outlander",
+      "triton",
+      "xpander"
+    ]
+  },
+  {
+    "brand": "morris",
+    "models": [
+      "minor"
+    ]
+  },
+  {
+    "brand": "nissan",
+    "models": [
+      "ad",
+      "almera",
+      "aura",
+      "bluebird",
+      "caravan sd23",
+      "cefiro",
+      "clipper",
+      "datsun",
+      "dayz",
+      "doctor",
+      "fb15",
+      "hb11",
+      "hb310",
+      "leaf",
+      "march",
+      "n16",
+      "n17",
+      "navara",
+      "note",
+      "plusar",
+      "president",
+      "primera",
+      "pulsar",
+      "roox",
+      "sakura",
+      "sunny",
+      "teana",
+      "trad",
+      "van nissan",
+      "whb11",
+      "wingroad",
+      "x-trail",
+      "ze 1"
+    ]
+  },
+  {
+    "brand": "perodua",
+    "models": [
+      "axia",
+      "bezza",
+      "kelisa",
+      "viva"
+    ]
+  },
+  {
+    "brand": "peugeot",
+    "models": [
+      "203",
+      "206",
+      "406",
+      "407",
+      "505"
+    ]
+  },
+  {
+    "brand": "skoda",
+    "models": [
+      "1102"
+    ]
+  },
+  {
+    "brand": "subaru",
+    "models": [
+      "gc3",
+      "pleo",
+      "xv"
+    ]
+  },
+  {
+    "brand": "suzuki",
+    "models": [
+      "a-star",
+      "alto",
+      "alto 800",
+      "baleno",
+      "celerio",
+      "ertiga",
+      "estilo",
+      "every wagon",
+      "fz",
+      "grand",
+      "hustler",
+      "jimny",
+      "liana",
+      "maruti",
+      "other",
+      "s-cross",
+      "spacia",
+      "stingray",
+      "swift",
+      "sx4",
+      "wagon r",
+      "wragonr",
+      "zen"
+    ]
+  },
+  {
+    "brand": "tata",
+    "models": [
+      "indica",
+      "nano",
+      "xenon"
+    ]
+  },
+  {
+    "brand": "tesla",
+    "models": [
+      "model"
+    ]
+  },
+  {
+    "brand": "toyota",
+    "models": [
+      "103",
+      "110",
+      "121",
+      "ae110",
+      "ae81",
+      "allion",
+      "aqua",
+      "at",
+      "at140",
+      "avanza",
+      "axio",
+      "belta",
+      "camry",
+      "carina",
+      "ce110",
+      "ceres",
+      "corilla",
+      "corolla",
+      "corona",
+      "corsa",
+      "dx",
+      "echo",
+      "ee111",
+      "elephant",
+      "fit",
+      "fortune",
+      "fortuner",
+      "gt86",
+      "harrier",
+      "hilux",
+      "ist110",
+      "kdh",
+      "ke50",
+      "ke72",
+      "land cruiser",
+      "land cruiser sahara",
+      "mark",
+      "passo",
+      "petrol",
+      "premier",
+      "premio",
+      "prius",
+      "raize",
+      "rav4",
+      "roomy",
+      "rush",
+      "sprinter",
+      "starlet",
+      "tank",
+      "townace",
+      "toyota",
+      "toyota corolla",
+      "toyota rav4",
+      "toyota vitz",
+      "vanguard",
+      "verossa",
+      "vios",
+      "vista",
+      "vitz",
+      "voxy",
+      "wigo",
+      "yaris"
+    ]
+  },
+  {
+    "brand": "volkswagen",
+    "models": [
+      "beetle",
+      "golf",
+      "jetta",
+      "passat",
+      "polo",
+      "t-cross"
+    ]
+  },
+  {
+    "brand": "volvo",
+    "models": [
+      "s40"
+    ]
+  },
+  {
+    "brand": "zotye",
+    "models": [
+      "z100"
+    ]
+  }
+]

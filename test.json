@@ -1,0 +1,11 @@
+{
+  "valuation_lkr": 16908665.48,
+  "forecast_lkr": 16266373.01,
+  "change": -642292.47,
+  "percentage_change": -3.8,
+  "trend": "depreciation",
+  "exchange_rate": 311.1386031557197,
+  "fx_note": "live",
+  "gdp_note": "from CSV 2025 latest quarter = 4.90",
+  "gdp_growth": 4.9
+}
